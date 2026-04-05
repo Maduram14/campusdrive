@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Campus Placement Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Campus Placement Tracker</h1>
+
+<div class="formBox">
+<input type="text" id="name" placeholder="Student Name">
+<input type="text" id="company" placeholder="Company">
+<button onclick="addStudent()">Add</button>
+<button onclick="loadStudents()">Load From JSON</button>
+</div>
+
+<input type="text" id="search" placeholder="Search Student..." onkeyup="searchStudent()">
+
+<div id="studentContainer">
+
+<div class="card">
+<h3>Rahul</h3>
+<p>Placed at TCS</p>
+</div>
+
+<div class="card">
+<h3>Ananya</h3>
+<p>Placed at Infosys</p>
+</div>
+
+<div class="card">
+<h3>Vikram</h3>
+<p>Placed at Wipro</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
